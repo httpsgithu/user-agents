@@ -5,7 +5,7 @@
   "dependencies": {},
   "devDependencies": {
     "json2yaml": "^1.1.0",
-    "pre-commit": "^1.2.2"
+    "pre-commit": "^2.0.0"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
